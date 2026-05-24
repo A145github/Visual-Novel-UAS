@@ -9,5 +9,7 @@ namespace DIALOGUE
         public GameObject root;
         public NameContainer nameContainer;
         public TextMeshProUGUI dialogueText;
+
+        // this is a random test
     }
 }
