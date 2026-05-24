@@ -1,0 +1,52 @@
+John "Hello World!" list(items -f long), playSong("Intro Song" -v 1)
+
+setScene("Classroom" -s 5.5)
+
+World "Hello, \"Qoute Here\" right back at you!"
+
+narrator "And so ended the traditional 'Hellow World' conversation.", playSong(End, -p 0.5), list(layers), saveGame(1 -g all -f simple)
+
+Test File "What in the actual fuck is happening right now, this is just a test, do not menntion it ragh, i want to \"eat you\" a bit. fdskajfkdashfldshafldshafahldlskahfdlafsdlkfhlkhsdaljkfhsadhfd fdsafdsafsdaffdsafdsafdsafdsafdsafasfsafdsfasfdsafdfdsfdasfds KFALFADFHDSALFHDSALKFHDALFHDASKLFHDSALKFHDSALKJFHDASLKHFDASF" background(dark wow whatever)
+
+End Test "End of test files- Proceed for a little of rambling (not for the task, just personal rambling about things that I'm passionate about)" 
+"Sincerely"
+"- Ayi"
+
+narrator
+
+Ayi "..."
+
+Ayi "..."
+
+Ayi "..."
+
+Ayi "I..."
+
+Ayi "I don't know what to do..."
+
+Ayi "..."
+
+Ayi "fine..."
+
+Ayi "Whatever..."
+"I'm questioning myself"
+"Have I tried my very best?"
+"Genuinely..."
+"..."
+"I don't know."
+"is that even a valid question to ask?"
+"Knowing that the answers are subjective or..."
+"Let's say that its not something that anyone can measure accurately"
+"hmm.."
+"I guess better not ask it... probably"
+
+Narrator "one step after another on a vast desert, with seemingly nothing in sight"
+"legs feels limb due to insufferable amount of walking"
+"god knows for how long"
+
+Ayi "Ugh..."
+"I don't see anything in the distances..."
+"it's just..."
+"Endless sands..."
+"I mean... it looks like it."
+"..."
